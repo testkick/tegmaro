@@ -1,0 +1,21 @@
+# Tegmaro
+
+> Tegmaro (Tegmaro Systems) designs and fields sensing hardware for environments where conventional systems fail — contested, remote, and resource-constrained conditions. Website: https://tegmaro.com. Contact: hello@tegmaro.com.
+
+## Why Tegmaro exists
+
+Most sensing hardware is built for the environment it was tested in, not the one it ends up in. When conditions get harder it degrades, drifts, or fails. Tegmaro takes on sensing problems that need a different approach: novel transduction, distributed architectures, and compute pushed to the edge. It works on a small number of hard problems at a time and stays with them past the prototype.
+
+## Focus areas
+
+- Chemical & Olfactory Sensing — solid-state gas and scent detection with native machine-readable output. Status: working prototype validated; applications undisclosed.
+- Distributed Space Sensing — low-cost mesh sensing for orbital object tracking, engineered to replace exquisite single-point systems. Status: concept / early design.
+- Sovereign Edge Compute — federated inference on low-cost hardware substrates; no cloud dependency, no single point of failure. Status: concept / early design.
+
+## Working with Tegmaro
+
+Tegmaro takes on a small number of engagements at a time. Email hello@tegmaro.com to request a briefing.
+
+## Pages
+
+- [Home](https://tegmaro.com/): overview, approach, programs, FAQ and contact
