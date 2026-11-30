@@ -166,6 +166,21 @@ a{color:inherit}a:hover{opacity:.8}
 .stat{flex:0 0 50%!important;box-sizing:border-box;padding:24px 12px 24px 0!important;border:0!important}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+/* Programs */
+.program-intro { max-width: 760px; margin-bottom: 3rem; }
+.program-intro h2, .program-row h3 { font-family: 'Space Grotesk', sans-serif; font-weight: 500; line-height: 1.07; letter-spacing: -.04em; }
+.program-intro h2 { font-size: clamp(3rem, 6vw, 6rem); margin: 0 0 .25em; }
+.program-intro p, .program-row p { margin: .75rem 0; font-size: 18px; line-height: 1.55; color: #c6c8c9; }
+.program-row { display: grid; grid-template-columns: 1fr 1fr; gap: 5%; align-items: center; padding: 3rem 0; border-top: 1px solid #36383a; }
+.program-row h3 { font-size: clamp(2rem, 3.3vw, 3.2rem); margin: .35em 0; }
+.program-row figure { margin: 0; }
+.program-row img { display: block; width: 100%; height: auto; }
+.program-stage, .program-row figcaption { font: 12px/1.4 'JetBrains Mono', monospace; text-transform: uppercase; letter-spacing: .08em; }
+.program-stage { color: #5fd4c4; }
+.program-row figcaption { margin-top: .6em; font-size: 10px; color: #c6c8c9; }
+@media (max-width: 760px) {
+  .program-row { grid-template-columns: 1fr; gap: 1.3rem; padding: 2rem 0; }
+}
 </style>
 <style>
 html{scroll-behavior:smooth}
@@ -263,30 +278,43 @@ html{scroll-behavior:smooth}
 <!-- PROGRAMS (dark) -->
 <section id="programs" style="background:#0a0b0d">
 <div class="wrap v" style="max-width:1360px;margin:0 auto;padding:128px 48px 96px;box-sizing:border-box">
-<div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:56px">
-<div><div style="font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;letter-spacing:0.24em;color:#5fd4c4;margin-bottom:16px">FOCUS AREAS</div><h2 style="font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:clamp(32px,3.8vw,52px);line-height:1;letter-spacing:-0.04em;margin:0">Three programs.<br><span style="color:#777775">Three stages.</span></h2></div>
-<p style="font-size:17px;line-height:1.6;color:#a9acb0;max-width:400px;margin:0">From a validated working sensor to early-stage system design.</p>
-</div>
-<div style="display:flex;flex-wrap:wrap;gap:1px;background:#1f2225;border:1px solid #1f2225">
-<article style="flex:1 1 320px;min-width:0;background:#0a0b0d;padding:40px 32px;display:flex;flex-direction:column;gap:18px">
-<div style="display:flex;justify-content:space-between;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.2em;color:#8f9295"><span>TEGMARO · 01</span><span style="color:#5fd4c4">● VALIDATED</span></div>
-<h3 style="font-family:'Space Grotesk',sans-serif;font-size:28px;font-weight:500;line-height:1.08;letter-spacing:-0.03em;margin:12px 0 0">Chemical &amp; Olfactory Sensing</h3>
-<p style="font-size:16px;line-height:1.6;color:#a9acb0;margin:0">Solid-state gas and scent detection with native machine-readable output. Working prototype, undisclosed applications.</p>
-<div style="margin-top:auto;padding-top:20px;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.16em;color:#777775">SOLID-STATE · GAS &amp; SCENT · MACHINE-READABLE</div>
+<header class="program-intro">
+  <h2>Our programs</h2>
+  <p>We build sensors and explore how they can work together. Our chemical sensor has reached the prototype stage. Two early designs ask what distributed sensing can do in orbit and what computing close to a sensor can do in the field.</p>
+</header>
+<article id="chemical-olfactory" class="program-row">
+  <figure>
+    <img src="program-olfactory-ceramic.webp" width="1280" height="640" loading="lazy" decoding="async" alt="Eight outer graphite pads surround a central pad on a white ceramic tile.">
+    <figcaption>Graphite on ceramic · Sensor illustration</figcaption>
+  </figure>
+  <div>
+    <span class="program-stage">Prototype validated</span>
+    <h3>Chemical &amp; Olfactory Sensing</h3>
+    <p>A machine can record a sound or an image. What would it take to record a scent? Our prototype uses graphite and dopants on a ceramic tile. When the sensor responds to a gas or scent, it produces a signal that software can read. The next challenge is getting that measurement out of the lab and into the places where it matters.</p>
+  </div>
 </article>
-<article style="flex:1 1 320px;min-width:0;background:#0a0b0d;padding:40px 32px;display:flex;flex-direction:column;gap:18px">
-<div style="display:flex;justify-content:space-between;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.2em;color:#8f9295"><span>TEGMARO · 02</span><span style="color:#d9a05a">○ CONCEPT</span></div>
-<h3 style="font-family:'Space Grotesk',sans-serif;font-size:28px;font-weight:500;line-height:1.08;letter-spacing:-0.03em;margin:12px 0 0">Distributed Space Sensing</h3>
-<p style="font-size:16px;line-height:1.6;color:#a9acb0;margin:0">Low-cost mesh sensing for orbital object tracking, engineered to replace exquisite single-point systems.</p>
-<div style="margin-top:auto;padding-top:20px;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.16em;color:#777775">MESH · ORBITAL TRACKING · LOW-COST NODES</div>
+<article id="distributed-space" class="program-row">
+  <figure>
+    <img src="program-space.webp" width="1280" height="640" loading="lazy" decoding="async" alt="Concept illustration of successive observations across a night sky.">
+    <figcaption>Concept illustration</figcaption>
+  </figure>
+  <div>
+    <span class="program-stage">Early design</span>
+    <h3>Distributed Space Sensing</h3>
+    <p>An observation captures a moment. Tracking an object in orbit takes a series of them. We’re exploring how a network of low-cost sensors could combine observations from different vantage points. The design question is how much each node needs to see for the network to maintain a useful track.</p>
+  </div>
 </article>
-<article style="flex:1 1 320px;min-width:0;background:#0a0b0d;padding:40px 32px;display:flex;flex-direction:column;gap:18px">
-<div style="display:flex;justify-content:space-between;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.2em;color:#8f9295"><span>TEGMARO · 03</span><span style="color:#d9a05a">○ CONCEPT</span></div>
-<h3 style="font-family:'Space Grotesk',sans-serif;font-size:28px;font-weight:500;line-height:1.08;letter-spacing:-0.03em;margin:12px 0 0">Sovereign Edge Compute</h3>
-<p style="font-size:16px;line-height:1.6;color:#a9acb0;margin:0">Federated inference on low-cost hardware substrates — no cloud dependency, no single point of failure.</p>
-<div style="margin-top:auto;padding-top:20px;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.16em;color:#777775">FEDERATED · ON-DEVICE · SOVEREIGN</div>
+<article id="sovereign-edge" class="program-row">
+  <figure>
+    <img src="program-edge.webp" width="1280" height="721" loading="lazy" decoding="async" alt="Concept illustration of three embedded computing modules on a work surface.">
+    <figcaption>Concept illustration</figcaption>
+  </figure>
+  <div>
+    <span class="program-stage">Early design</span>
+    <h3>Sovereign Edge Compute</h3>
+    <p>When a remote sensor loses its connection, the measurements keep coming. We’re exploring how small, affordable computers could interpret those readings on site and share the work across devices. The aim is to keep field data and the decisions made from it under the operator’s control, even when the cloud is out of reach.</p>
+  </div>
 </article>
-</div>
 <div style="display:flex;flex-wrap:wrap;margin-top:56px;border-top:1px solid #1f2225">
 <div class="stat" style="flex:1 1 220px;padding:32px 24px 0 0"><div style="font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:48px;letter-spacing:-0.04em;line-height:1">3</div><div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.18em;color:#8f9295;margin-top:12px">ACTIVE PROGRAMS</div></div>
 <div class="stat" style="flex:1 1 220px;padding:32px 24px 0 0"><div style="font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:48px;letter-spacing:-0.04em;line-height:1">1</div><div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.18em;color:#8f9295;margin-top:12px">PROTOTYPE VALIDATED</div></div>
@@ -330,7 +358,7 @@ html{scroll-behavior:smooth}
 <div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:40px;margin-bottom:56px">
 <div style="font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:clamp(40px,7vw,104px);letter-spacing:-0.05em;line-height:0.9;color:#ffffff">TEGMARO</div>
 <div style="display:flex;flex-wrap:wrap;gap:64px">
-<div style="display:flex;flex-direction:column;gap:12px"><div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.2em;color:#8f9295;margin-bottom:4px">PROGRAMS</div><a href="#programs" style="text-decoration:none;font-size:15px;color:#d6d8da">Chemical &amp; Olfactory</a><a href="#programs" style="text-decoration:none;font-size:15px;color:#d6d8da">Distributed Space</a><a href="#programs" style="text-decoration:none;font-size:15px;color:#d6d8da">Sovereign Edge Compute</a></div>
+<div style="display:flex;flex-direction:column;gap:12px"><div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.2em;color:#8f9295;margin-bottom:4px">PROGRAMS</div><a href="#chemical-olfactory" style="text-decoration:none;font-size:15px;color:#d6d8da">Chemical &amp; Olfactory</a><a href="#distributed-space" style="text-decoration:none;font-size:15px;color:#d6d8da">Distributed Space</a><a href="#sovereign-edge" style="text-decoration:none;font-size:15px;color:#d6d8da">Sovereign Edge Compute</a></div>
 <div style="display:flex;flex-direction:column;gap:12px"><div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.2em;color:#8f9295;margin-bottom:4px">COMPANY</div><a href="#approach" style="text-decoration:none;font-size:15px;color:#d6d8da">Approach</a><a href="#why" style="text-decoration:none;font-size:15px;color:#d6d8da">Why we exist</a><a href="#faq" style="text-decoration:none;font-size:15px;color:#d6d8da">FAQ</a><a href="#contact" style="text-decoration:none;font-size:15px;color:#d6d8da">Contact</a></div>
 </div>
 </div>
