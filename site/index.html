@@ -7,9 +7,8 @@
 <meta name="description" content="Tegmaro designs and fields sensing hardware for contested, remote and resource-constrained environments: chemical and olfactory sensing, distributed space sensing, and sovereign edge compute.">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <link rel="canonical" href="https://tegmaro.com/">
-<meta name="theme-color" content="#0a0d10">
+<meta name="theme-color" content="#0a0b0d">
 <meta name="author" content="Tegmaro Systems">
-<!-- Open Graph / social previews (LinkedIn, Slack, iMessage, etc.) -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Tegmaro">
 <meta property="og:title" content="Tegmaro — Sensor systems built for difficult environments">
@@ -29,7 +28,6 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="alternate" type="text/plain" href="/llms.txt" title="LLM-readable summary">
 <link rel="sitemap" type="application/xml" href="/sitemap.xml">
-<!-- Structured data: Organization, WebSite, WebPage, programs, FAQ -->
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -150,240 +148,193 @@
 }
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500&amp;family=JetBrains+Mono:wght@400;600&amp;family=Space+Grotesk:wght@500;600&amp;display=swap" rel="stylesheet">
 <style>
-body{margin:0;background:#0a0d10}
-a{color:#5fd4c4}a:hover{color:#8fe6da}
+body{margin:0;background:#0a0b0d}
+a{color:inherit}a:hover{opacity:.8}
 @keyframes ping{0%{transform:scale(1);opacity:.7}75%,100%{transform:scale(4);opacity:0}}
-@keyframes sweep{0%{transform:translateY(-100%)}100%{transform:translateY(420%)}}
 @keyframes flick{0%,100%{opacity:.35}50%{opacity:1}}
-@keyframes dash{to{stroke-dashoffset:-40}}
+@keyframes sweep{0%{transform:translateY(-100%)}100%{transform:translateY(420%)}}
+@keyframes draw{0%{stroke-dashoffset:1}55%,100%{stroke-dashoffset:0}}
+@keyframes cyc{0%,21%{transform:translateY(0)}25%,46%{transform:translateY(-20%)}50%,71%{transform:translateY(-40%)}75%,96%{transform:translateY(-60%)}100%{transform:translateY(-80%)}}
 @media (max-width:640px){
 .wrap{padding-left:20px!important;padding-right:20px!important}
 .wrap.v{padding-top:72px!important;padding-bottom:72px!important;gap:36px!important}
 .nl{display:none!important}
-.stat{flex:0 0 50%!important;box-sizing:border-box;padding:28px 12px 28px 0!important;border:0!important}
-.stat div:first-child{font-size:44px!important}
+.hero-r{text-align:left!important}
+.fan{display:none!important}
+.stat{flex:0 0 50%!important;box-sizing:border-box;padding:24px 12px 24px 0!important;border:0!important}
 }
-
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
 <style>
 html{scroll-behavior:smooth}
-@media (prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
-.skip{position:absolute;left:-9999px}.skip:focus{left:16px;top:16px;z-index:10;background:#5fd4c4;color:#0a0d10;padding:10px 14px}
+.skip{position:absolute;left:-9999px}.skip:focus{left:16px;top:16px;z-index:10;background:#5fd4c4;color:#0a0b0d;padding:10px 14px}
 </style>
 </head>
 <body>
-<a class="skip" href="#top">Skip to content</a>
-<div style="background:#0a0d10;color:#e8ebee;font-family:'IBM Plex Sans',sans-serif;width:100%;min-height:100vh;position:relative;overflow:hidden">
+<a class="skip" href="#why">Skip to content</a>
+<div style="background:#0a0b0d;color:#ffffff;font-family:'Geist',system-ui,sans-serif;letter-spacing:-0.02em;width:100%;min-height:100vh;overflow:hidden">
 
+<!-- HERO (grained stone) -->
+<section id="top" style="position:relative;background:radial-gradient(ellipse 90% 80% at 25% 10%,#5d5f5c 0%,#3a3c3b 45%,#1a1b1c 100%);overflow:hidden">
+<svg aria-hidden="true" style="position:absolute;inset:0;width:100%;height:100%;opacity:0.32;mix-blend-mode:overlay;pointer-events:none"><filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" stitchTiles="stitch"></feTurbulence></filter><rect width="100%" height="100%" filter="url(#grain)"></rect></svg>
 
-<header style="position:relative;z-index:2;border-bottom:1px solid #1c2328">
-<div class="wrap" style="max-width:1280px;margin:0 auto;padding:20px 40px;box-sizing:border-box;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px">
-<a href="#top" style="display:flex;align-items:center;gap:12px;text-decoration:none;color:#e8ebee">
-<svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="11" fill="none" stroke="#3a4a52" stroke-width="1"></circle><circle cx="15" cy="15" r="6.5" fill="none" stroke="#5fd4c4" stroke-width="1.4"></circle><circle cx="15" cy="15" r="2.6" fill="#5fd4c4"></circle></svg>
-<span style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:19px;letter-spacing:0.08em">TEGMARO</span>
+<header style="position:relative;z-index:2">
+<div class="wrap" style="max-width:1360px;margin:0 auto;padding:24px 48px;box-sizing:border-box;display:flex;align-items:center;justify-content:space-between;gap:12px">
+<a href="#top" style="display:flex;align-items:center;gap:12px;text-decoration:none;color:#ffffff">
+<svg width="28" height="28" viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="11" fill="none" stroke="rgba(255,255,255,0.45)" stroke-width="1"></circle><circle cx="15" cy="15" r="6.5" fill="none" stroke="#5fd4c4" stroke-width="1.5"></circle><circle cx="15" cy="15" r="2.6" fill="#5fd4c4"></circle></svg>
+<span style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:18px;letter-spacing:0.14em;line-height:1">TEGMARO<br><span style="font-size:10px;letter-spacing:0.32em;opacity:0.75">SYSTEMS</span></span>
 </a>
-<nav style="display:flex;flex-wrap:wrap;align-items:center;gap:6px">
-<a class="nl" href="#programs" style="color:#c7ced3;text-decoration:none;font-size:14px;padding:12px 14px">Programs</a>
-<a class="nl" href="#approach" style="color:#c7ced3;text-decoration:none;font-size:14px;padding:12px 14px">Approach</a>
-<a class="nl" href="#why" style="color:#c7ced3;text-decoration:none;font-size:14px;padding:12px 14px">Why we exist</a>
-<a href="#contact" style="color:#0a0d10;background:#5fd4c4;text-decoration:none;font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:14px;padding:12px 18px;border-radius:2px;margin-left:8px">Request a briefing</a>
+<nav style="display:flex;align-items:center;gap:4px">
+<a class="nl" href="#programs" style="text-decoration:none;font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;letter-spacing:0.2em;padding:14px 14px">PROGRAMS</a>
+<a class="nl" href="#approach" style="text-decoration:none;font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;letter-spacing:0.2em;padding:14px 14px">APPROACH</a>
+<a class="nl" href="#faq" style="text-decoration:none;font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;letter-spacing:0.2em;padding:14px 14px">FAQ</a>
+<a href="#contact" style="text-decoration:none;font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;letter-spacing:0.2em;padding:12px 16px;border:1px solid rgba(255,255,255,0.6);margin-left:8px">BRIEFING</a>
 </nav>
 </div>
 </header>
 
+<div class="wrap v" style="position:relative;z-index:1;max-width:1360px;margin:0 auto;padding:150px 48px 56px;box-sizing:border-box;display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:32px">
+<h1 style="font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:clamp(40px,5.4vw,78px);line-height:0.98;letter-spacing:-0.04em;margin:0;flex:1 1 560px">Sensor systems<br>built for difficult<br>environments.</h1>
+<div class="hero-r" aria-hidden="true" style="flex:0 1 auto;text-align:right;font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:clamp(28px,3.4vw,48px);line-height:1.05;letter-spacing:-0.04em">
+<div style="opacity:0.7">for</div>
+<div style="height:1.1em;overflow:hidden"><div style="display:flex;flex-direction:column;animation:cyc 12s cubic-bezier(.7,0,.2,1) infinite"><span style="height:1.1em">contested ground</span><span style="height:1.1em">remote sites</span><span style="height:1.1em">thin power</span><span style="height:1.1em">low orbit</span><span style="height:1.1em">contested ground</span></div></div>
+</div>
+</div>
+
+<div class="wrap" style="position:relative;z-index:1;max-width:1360px;margin:0 auto;padding:0 48px 48px;box-sizing:border-box;display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;align-items:flex-end">
+<p style="font-size:18px;line-height:1.55;color:rgba(255,255,255,0.82);max-width:520px;margin:0">Tegmaro designs and fields sensing hardware where conventional systems fail — contested, remote, and resource-constrained conditions.</p>
+<div style="display:flex;flex-wrap:wrap;gap:10px">
+<a href="#programs" style="text-decoration:none;background:#ffffff;color:#0a0b0d;font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;letter-spacing:0.2em;padding:16px 20px">EXPLORE PROGRAMS →</a>
+<a href="#contact" style="text-decoration:none;color:#ffffff;font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;letter-spacing:0.2em;padding:15px 20px;border:1px solid rgba(255,255,255,0.6)">REQUEST A BRIEFING</a>
+</div>
+</div>
+
+<!-- wide sensor panel -->
+<div class="wrap" style="position:relative;z-index:1;max-width:1360px;margin:0 auto;padding:0 48px;box-sizing:border-box">
+<div aria-hidden="true" style="position:relative;height:clamp(300px,38vw,540px);background:#0a0b0d;border-radius:6px 6px 0 0;overflow:hidden">
+<div style="position:absolute;inset:0;background-image:linear-gradient(#161b1e 1px,transparent 1px),linear-gradient(90deg,#161b1e 1px,transparent 1px);background-size:48px 48px"></div>
+<div style="position:absolute;left:50%;top:55%;width:70vw;max-width:900px;aspect-ratio:1;transform:translate(-50%,-50%);border:1px solid #1f3a37;border-radius:50%"></div>
+<div style="position:absolute;left:50%;top:55%;width:40vw;max-width:520px;aspect-ratio:1;transform:translate(-50%,-50%);border:1px solid #23413d;border-radius:50%"></div>
+<div style="position:absolute;left:50%;top:55%;width:14vw;max-width:180px;aspect-ratio:1;transform:translate(-50%,-50%);border:1px solid #2e5a54;border-radius:50%"></div>
+<div style="position:absolute;left:0;right:0;top:0;height:25%;background:linear-gradient(180deg,transparent,rgba(95,212,196,0.12),transparent);animation:sweep 8s linear infinite"></div>
+<div style="position:absolute;left:50%;top:55%;width:12px;height:12px;margin:-6px 0 0 -6px;border-radius:50%;background:#5fd4c4"></div>
+<div style="position:absolute;left:50%;top:55%;width:12px;height:12px;margin:-6px 0 0 -6px;border-radius:50%;background:#5fd4c4;animation:ping 2.8s ease-out infinite"></div>
+<div style="position:absolute;left:24%;top:30%;width:7px;height:7px;border-radius:50%;background:#5fd4c4;animation:flick 3s ease-in-out infinite"></div>
+<div style="position:absolute;left:74%;top:24%;width:7px;height:7px;border-radius:50%;background:#5fd4c4;animation:flick 3.6s ease-in-out infinite;animation-delay:1s"></div>
+<div style="position:absolute;left:32%;top:80%;width:7px;height:7px;border-radius:50%;background:#c98a3e"></div>
+<div style="position:absolute;left:32%;top:80%;width:7px;height:7px;border-radius:50%;background:#c98a3e;animation:ping 3.8s ease-out infinite;animation-delay:1.4s"></div>
+<div style="position:absolute;left:68%;top:76%;width:7px;height:7px;border-radius:50%;background:#5fd4c4;animation:flick 2.6s ease-in-out infinite"></div>
+<div style="position:absolute;left:20px;top:18px;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.2em;color:#8f9aa1">FIELD · MESH VIEW</div>
+<div style="position:absolute;right:20px;top:18px;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.2em;color:#5fd4c4">EDGE · NO CLOUD</div>
+</div>
+</div>
+</section>
+
 <main>
-<!-- HERO -->
-<section id="top" style="position:relative;border-bottom:1px solid #1c2328;background-image:radial-gradient(circle,rgba(232,235,238,0.06) 1px,transparent 1.6px);background-size:32px 32px">
-<div class="wrap v" style="max-width:1280px;margin:0 auto;padding:112px 40px 120px;box-sizing:border-box;display:flex;flex-wrap:wrap;align-items:center;gap:64px">
-<div style="flex:1 1 520px;min-width:0">
-<div style="display:inline-flex;align-items:center;gap:10px;font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:0.18em;color:#5fd4c4;border:1px solid #23413d;padding:8px 12px;border-radius:2px;margin-bottom:32px"><span style="width:6px;height:6px;border-radius:50%;background:#5fd4c4;animation:flick 2.4s ease-in-out infinite"></span>ADVANCED SENSOR SYSTEMS</div>
-<h1 style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:clamp(44px,6vw,84px);line-height:1.0;letter-spacing:-0.025em;margin:0 0 32px">Sensor systems built for <span style="color:#5fd4c4">difficult environments.</span></h1>
-<p style="font-size:19px;line-height:1.6;color:#a9b2b8;max-width:540px;margin:0 0 44px">Tegmaro designs and fields sensing hardware where conventional systems fail — contested, remote, and resource-constrained conditions.</p>
-<div style="display:flex;flex-wrap:wrap;gap:14px">
-<a href="#programs" style="display:inline-flex;align-items:center;gap:10px;background:#5fd4c4;color:#0a0d10;text-decoration:none;font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:16px;padding:16px 26px;border-radius:2px">Explore our programs <span aria-hidden="true">→</span></a>
-<a href="#contact" style="display:inline-flex;align-items:center;gap:10px;color:#e8ebee;text-decoration:none;font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:16px;padding:15px 26px;border:1px solid #3a4a52;border-radius:2px">Request a briefing</a>
-</div>
-</div>
-
-<!-- sensor field visual -->
-<div aria-hidden="true" style="flex:1 1 420px;min-width:0;max-width:560px">
-<div style="position:relative;aspect-ratio:1/1;border:1px solid #1c2328;background:linear-gradient(160deg,#0e1418,#0a0d10);overflow:hidden">
-<div style="position:absolute;inset:0;background-image:linear-gradient(#1a2227 1px,transparent 1px),linear-gradient(90deg,#1a2227 1px,transparent 1px);background-size:56px 56px;opacity:0.7"></div>
-<div style="position:absolute;inset:12%;border:1px solid #23413d;border-radius:50%"></div>
-<div style="position:absolute;inset:28%;border:1px solid #1f3532;border-radius:50%"></div>
-<svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true" style="position:absolute;inset:0;width:100%;height:100%"><g stroke="#3a6b64" stroke-width="0.3" fill="none" stroke-dasharray="1.2 1.2" style="animation:dash 6s linear infinite"><line x1="50" y1="50" x2="22" y2="26"></line><line x1="50" y1="50" x2="80" y2="30"></line><line x1="50" y1="50" x2="28" y2="76"></line><line x1="50" y1="50" x2="76" y2="72"></line><line x1="22" y1="26" x2="80" y2="30"></line><line x1="28" y1="76" x2="76" y2="72"></line></g></svg>
-<div style="position:absolute;left:0;right:0;top:0;height:25%;background:linear-gradient(180deg,transparent,rgba(95,212,196,0.14),transparent);animation:sweep 7s linear infinite"></div>
-<div style="position:absolute;left:50%;top:50%;width:12px;height:12px;margin:-6px 0 0 -6px;border-radius:50%;background:#5fd4c4"></div>
-<div style="position:absolute;left:50%;top:50%;width:12px;height:12px;margin:-6px 0 0 -6px;border-radius:50%;background:#5fd4c4;animation:ping 2.8s ease-out infinite"></div>
-<div style="position:absolute;left:22%;top:26%;width:8px;height:8px;margin:-4px 0 0 -4px;border-radius:50%;background:#5fd4c4;animation:flick 3s ease-in-out infinite"></div>
-<div style="position:absolute;left:80%;top:30%;width:8px;height:8px;margin:-4px 0 0 -4px;border-radius:50%;background:#5fd4c4;animation:flick 3.6s ease-in-out infinite;animation-delay:1s"></div>
-<div style="position:absolute;left:28%;top:76%;width:8px;height:8px;margin:-4px 0 0 -4px;border-radius:50%;background:#c98a3e"></div>
-<div style="position:absolute;left:28%;top:76%;width:8px;height:8px;margin:-4px 0 0 -4px;border-radius:50%;background:#c98a3e;animation:ping 3.8s ease-out infinite;animation-delay:1.4s"></div>
-<div style="position:absolute;left:76%;top:72%;width:8px;height:8px;margin:-4px 0 0 -4px;border-radius:50%;background:#5fd4c4;animation:flick 2.6s ease-in-out infinite;animation-delay:.5s"></div>
-<div style="position:absolute;left:18px;top:16px;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.14em;color:#8f9aa1">FIELD · MESH VIEW</div>
-<div style="position:absolute;right:18px;bottom:16px;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.14em;color:#5fd4c4">EDGE · NO CLOUD</div>
-<div style="position:absolute;left:18px;bottom:16px;width:28px;height:28px;border-left:1px solid #5fd4c4;border-bottom:1px solid #5fd4c4"></div>
-<div style="position:absolute;right:18px;top:16px;width:28px;height:28px;border-right:1px solid #5fd4c4;border-top:1px solid #5fd4c4"></div>
-</div>
-</div>
-</div>
-</section>
-
-<!-- APPROACH -->
-<section id="approach" style="border-bottom:1px solid #1c2328">
-<div class="wrap v" style="max-width:1280px;margin:0 auto;padding:112px 40px;box-sizing:border-box">
-<div style="font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:0.18em;color:#5fd4c4;margin-bottom:18px">HOW WE WORK</div>
-<h2 style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:clamp(32px,4vw,52px);line-height:1.08;letter-spacing:-0.02em;margin:0 0 56px;max-width:760px">A different approach to sensing in hard conditions.</h2>
-<div style="display:flex;flex-wrap:wrap;gap:1px;background:#1c2328;border:1px solid #1c2328">
-<div style="flex:1 1 260px;background:#0a0d10;padding:36px 32px;display:flex;flex-direction:column;gap:14px">
-<div style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#5a656b">01</div>
-<svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="#5fd4c4" stroke-width="1.5" aria-hidden="true"><path d="M2 14h5l3-8 4 16 3-8h9"></path></svg>
-<h3 style="font-family:'Space Grotesk',sans-serif;font-size:20px;font-weight:600;margin:0">Novel transduction</h3>
-<p style="font-size:15px;line-height:1.6;color:#8f9aa1;margin:0">New ways of turning the physical world into signal, chosen for the conditions rather than the test bench.</p>
-</div>
-<div style="flex:1 1 260px;background:#0a0d10;padding:36px 32px;display:flex;flex-direction:column;gap:14px">
-<div style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#5a656b">02</div>
-<svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="#5fd4c4" stroke-width="1.5" aria-hidden="true"><circle cx="14" cy="14" r="2.5"></circle><circle cx="4" cy="5" r="2"></circle><circle cx="24" cy="6" r="2"></circle><circle cx="5" cy="23" r="2"></circle><circle cx="23" cy="23" r="2"></circle><path d="M12 12L6 7M16 12l6-5M12 16l-5 5M16 16l5 5"></path></svg>
-<h3 style="font-family:'Space Grotesk',sans-serif;font-size:20px;font-weight:600;margin:0">Distributed architectures</h3>
-<p style="font-size:15px;line-height:1.6;color:#8f9aa1;margin:0">Many low-cost nodes in place of one exquisite system — so losing a node never means losing the picture.</p>
-</div>
-<div style="flex:1 1 260px;background:#0a0d10;padding:36px 32px;display:flex;flex-direction:column;gap:14px">
-<div style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#5a656b">03</div>
-<svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="#5fd4c4" stroke-width="1.5" aria-hidden="true"><rect x="7" y="7" width="14" height="14"></rect><rect x="11" y="11" width="6" height="6"></rect><path d="M11 2v5M17 2v5M11 21v5M17 21v5M2 11h5M2 17h5M21 11h5M21 17h5"></path></svg>
-<h3 style="font-family:'Space Grotesk',sans-serif;font-size:20px;font-weight:600;margin:0">Compute at the edge</h3>
-<p style="font-size:15px;line-height:1.6;color:#8f9aa1;margin:0">Inference runs where the data is made. No cloud dependency, no single point of failure.</p>
-</div>
-<div style="flex:1 1 260px;background:#0a0d10;padding:36px 32px;display:flex;flex-direction:column;gap:14px">
-<div style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#5a656b">04</div>
-<svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="#5fd4c4" stroke-width="1.5" aria-hidden="true"><path d="M3 24L14 4l11 20z"></path><path d="M9 17h10"></path></svg>
-<h3 style="font-family:'Space Grotesk',sans-serif;font-size:20px;font-weight:600;margin:0">Past the prototype</h3>
-<p style="font-size:15px;line-height:1.6;color:#8f9aa1;margin:0">We take on a small number of hard problems at a time, and stay with them into the field.</p>
-</div>
-</div>
-</div>
-</section>
-
-<!-- PROGRAMS -->
-<section id="programs" style="border-bottom:1px solid #1c2328;background:#0c1013">
-<div class="wrap v" style="max-width:1280px;margin:0 auto;padding:112px 40px;box-sizing:border-box">
-<div style="display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:56px">
+<!-- STATEMENT (dark, fanning signal lines) -->
+<section id="why" style="position:relative;background:#0a0b0d">
+<svg class="fan" aria-hidden="true" viewBox="0 0 1000 700" preserveAspectRatio="none" style="position:absolute;inset:0;width:100%;height:100%;pointer-events:none"><defs><linearGradient id="fan" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#3f6fd8"></stop><stop offset="1" stop-color="#5fd4c4"></stop></linearGradient></defs><g fill="none" stroke="url(#fan)" stroke-width="1.2" vector-effect="non-scaling-stroke"><path pathLength="1" stroke-dasharray="1" d="M60 620 C 90 420, 140 200, 190 0" style="animation:draw 7s ease-out infinite"></path><path pathLength="1" stroke-dasharray="1" d="M60 620 C 110 420, 230 200, 360 0" style="animation:draw 7s ease-out infinite;animation-delay:.25s"></path><path pathLength="1" stroke-dasharray="1" d="M60 620 C 130 430, 330 220, 540 0" style="animation:draw 7s ease-out infinite;animation-delay:.5s"></path><path pathLength="1" stroke-dasharray="1" d="M60 620 C 160 450, 440 240, 730 0" style="animation:draw 7s ease-out infinite;animation-delay:.75s"></path><path pathLength="1" stroke-dasharray="1" d="M60 620 C 190 480, 560 280, 940 0" style="animation:draw 7s ease-out infinite;animation-delay:1s"></path></g></svg>
+<div class="wrap v" style="position:relative;max-width:1360px;margin:0 auto;padding:160px 48px 140px;box-sizing:border-box;display:flex;flex-direction:column;align-items:flex-end;gap:40px">
 <div style="max-width:720px">
-<div style="font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:0.18em;color:#5fd4c4;margin-bottom:18px">THREE PROGRAMS · THREE STAGES</div>
-<h2 style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:clamp(32px,4vw,52px);line-height:1.08;letter-spacing:-0.02em;margin:0">Focus areas</h2>
+<div style="font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;letter-spacing:0.24em;color:#5fd4c4;margin-bottom:24px">WHY WE EXIST</div>
+<h2 style="font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:clamp(30px,3.6vw,50px);line-height:1.05;letter-spacing:-0.04em;margin:0 0 28px">Most sensing hardware is built for the environment it was tested in — not the one it ends up in.</h2>
+<p style="font-size:18px;line-height:1.6;color:#a9acb0;margin:0">When conditions get harder, it degrades, drifts, or simply fails. Tegmaro takes on the sensing problems that call for a different approach: novel transduction, distributed architectures, and compute pushed to the edge.</p>
 </div>
-<p style="font-size:17px;line-height:1.6;color:#a9b2b8;max-width:420px;margin:0">From a validated working sensor to early-stage system design.</p>
 </div>
-<div style="display:flex;flex-wrap:wrap;gap:24px">
+<div class="fan" style="position:absolute;left:calc(6% - 6px);bottom:11%;width:12px;height:12px;border-radius:50%;border:1.5px solid #5fd4c4;box-sizing:border-box"></div>
+</section>
 
-<article style="flex:1 1 320px;min-width:0;border:1px solid #23413d;background:#0a0d10;display:flex;flex-direction:column">
-<div style="height:4px;background:#5fd4c4"></div>
-<div style="padding:36px 32px;display:flex;flex-direction:column;gap:18px;flex:1">
-<div style="display:flex;align-items:center;justify-content:space-between"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:0.14em;color:#8f9aa1">TEGMARO · 01</span><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="8" r="3" fill="#5fd4c4"></circle><circle cx="7" cy="22" r="3" fill="#3a4a52"></circle><circle cx="23" cy="22" r="3" fill="#3a4a52"></circle><path d="M15 8L7 22M15 8l8 14M7 22h16" stroke="#3a4a52" stroke-width="1"></path></svg></div>
-<h3 style="font-family:'Space Grotesk',sans-serif;font-size:26px;font-weight:600;line-height:1.15;margin:0">Chemical &amp; Olfactory Sensing</h3>
-<p style="font-size:16px;line-height:1.6;color:#a9b2b8;margin:0">Solid-state gas and scent detection with native machine-readable output. Working prototype, undisclosed applications.</p>
-<div style="display:flex;flex-wrap:wrap;gap:8px"><span style="font-size:12px;color:#c7ced3;border:1px solid #2a3439;padding:5px 10px;border-radius:999px">Solid-state</span><span style="font-size:12px;color:#c7ced3;border:1px solid #2a3439;padding:5px 10px;border-radius:999px">Gas &amp; scent</span><span style="font-size:12px;color:#c7ced3;border:1px solid #2a3439;padding:5px 10px;border-radius:999px">Machine-readable</span></div>
-<div style="margin-top:auto;padding-top:20px;border-top:1px solid #1c2328;display:flex;align-items:center;gap:10px;font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:0.12em;color:#5fd4c4"><span style="width:8px;height:8px;border-radius:50%;background:#5fd4c4"></span>PROTOTYPE VALIDATED</div>
+<!-- APPROACH (light) -->
+<section id="approach" style="background:#f4f3ee;color:#0a0b0d">
+<div class="wrap v" style="max-width:1360px;margin:0 auto;padding:128px 48px;box-sizing:border-box">
+<div style="font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;letter-spacing:0.24em;color:#5a5a58;margin-bottom:16px">OUR APPROACH</div>
+<h2 style="font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:clamp(32px,3.8vw,52px);line-height:1;letter-spacing:-0.04em;margin:0 0 64px">How we work.</h2>
+<div style="display:flex;flex-wrap:wrap;column-gap:48px;row-gap:40px">
+<div style="flex:1 1 420px;display:flex;gap:20px"><div style="width:2px;flex:none;background:linear-gradient(180deg,#5fd4c4,#3f6fd8)"></div><div><div style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#777775;letter-spacing:0.2em;margin-bottom:10px">01</div><h3 style="font-family:'Space Grotesk',sans-serif;font-size:24px;font-weight:500;letter-spacing:-0.03em;margin:0 0 8px">Novel transduction</h3><div style="font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:600;letter-spacing:0.18em;color:#0f8a7d;margin-bottom:12px">NEW WAYS TO TURN THE WORLD INTO SIGNAL.</div><p style="font-size:16px;line-height:1.6;color:#5a5a58;margin:0">Transduction chosen for the conditions rather than the test bench.</p></div></div>
+<div style="flex:1 1 420px;display:flex;gap:20px"><div style="width:2px;flex:none;background:linear-gradient(180deg,#5fd4c4,#3f6fd8)"></div><div><div style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#777775;letter-spacing:0.2em;margin-bottom:10px">02</div><h3 style="font-family:'Space Grotesk',sans-serif;font-size:24px;font-weight:500;letter-spacing:-0.03em;margin:0 0 8px">Distributed architectures</h3><div style="font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:600;letter-spacing:0.18em;color:#0f8a7d;margin-bottom:12px">MANY NODES. NO SINGLE POINT.</div><p style="font-size:16px;line-height:1.6;color:#5a5a58;margin:0">Low-cost nodes in place of one exquisite system, so losing a node never means losing the picture.</p></div></div>
+<div style="flex:1 1 420px;display:flex;gap:20px"><div style="width:2px;flex:none;background:linear-gradient(180deg,#5fd4c4,#3f6fd8)"></div><div><div style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#777775;letter-spacing:0.2em;margin-bottom:10px">03</div><h3 style="font-family:'Space Grotesk',sans-serif;font-size:24px;font-weight:500;letter-spacing:-0.03em;margin:0 0 8px">Compute at the edge</h3><div style="font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:600;letter-spacing:0.18em;color:#0f8a7d;margin-bottom:12px">INFERENCE WHERE THE DATA IS MADE.</div><p style="font-size:16px;line-height:1.6;color:#5a5a58;margin:0">No cloud dependency, no single point of failure.</p></div></div>
+<div style="flex:1 1 420px;display:flex;gap:20px"><div style="width:2px;flex:none;background:linear-gradient(180deg,#5fd4c4,#3f6fd8)"></div><div><div style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#777775;letter-spacing:0.2em;margin-bottom:10px">04</div><h3 style="font-family:'Space Grotesk',sans-serif;font-size:24px;font-weight:500;letter-spacing:-0.03em;margin:0 0 8px">Past the prototype</h3><div style="font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:600;letter-spacing:0.18em;color:#0f8a7d;margin-bottom:12px">FEW PROBLEMS. FULL COMMITMENT.</div><p style="font-size:16px;line-height:1.6;color:#5a5a58;margin:0">We take on a small number of hard problems at a time, and stay with them into the field.</p></div></div>
 </div>
+</div>
+</section>
+
+<!-- PROGRAMS (dark) -->
+<section id="programs" style="background:#0a0b0d">
+<div class="wrap v" style="max-width:1360px;margin:0 auto;padding:128px 48px 96px;box-sizing:border-box">
+<div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:56px">
+<div><div style="font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;letter-spacing:0.24em;color:#5fd4c4;margin-bottom:16px">FOCUS AREAS</div><h2 style="font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:clamp(32px,3.8vw,52px);line-height:1;letter-spacing:-0.04em;margin:0">Three programs.<br><span style="color:#777775">Three stages.</span></h2></div>
+<p style="font-size:17px;line-height:1.6;color:#a9acb0;max-width:400px;margin:0">From a validated working sensor to early-stage system design.</p>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:1px;background:#1f2225;border:1px solid #1f2225">
+<article style="flex:1 1 320px;min-width:0;background:#0a0b0d;padding:40px 32px;display:flex;flex-direction:column;gap:18px">
+<div style="display:flex;justify-content:space-between;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.2em;color:#8f9295"><span>TEGMARO · 01</span><span style="color:#5fd4c4">● VALIDATED</span></div>
+<h3 style="font-family:'Space Grotesk',sans-serif;font-size:28px;font-weight:500;line-height:1.08;letter-spacing:-0.03em;margin:12px 0 0">Chemical &amp; Olfactory Sensing</h3>
+<p style="font-size:16px;line-height:1.6;color:#a9acb0;margin:0">Solid-state gas and scent detection with native machine-readable output. Working prototype, undisclosed applications.</p>
+<div style="margin-top:auto;padding-top:20px;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.16em;color:#777775">SOLID-STATE · GAS &amp; SCENT · MACHINE-READABLE</div>
 </article>
-
-<article style="flex:1 1 320px;min-width:0;border:1px solid #1c2328;background:#0a0d10;display:flex;flex-direction:column">
-<div style="height:4px;background:#c98a3e"></div>
-<div style="padding:36px 32px;display:flex;flex-direction:column;gap:18px;flex:1">
-<div style="display:flex;align-items:center;justify-content:space-between"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:0.14em;color:#8f9aa1">TEGMARO · 02</span><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="2.4" fill="#5fd4c4"></circle><circle cx="4" cy="6" r="1.8" fill="#3a4a52"></circle><circle cx="26" cy="7" r="1.8" fill="#3a4a52"></circle><circle cx="5" cy="25" r="1.8" fill="#3a4a52"></circle><circle cx="25" cy="24" r="1.8" fill="#3a4a52"></circle><path d="M15 15L4 6M15 15l11-8M15 15L5 25M15 15l10 9" stroke="#3a4a52" stroke-width="0.8"></path></svg></div>
-<h3 style="font-family:'Space Grotesk',sans-serif;font-size:26px;font-weight:600;line-height:1.15;margin:0">Distributed Space Sensing</h3>
-<p style="font-size:16px;line-height:1.6;color:#a9b2b8;margin:0">Low-cost mesh sensing for orbital object tracking, engineered to replace exquisite single-point systems.</p>
-<div style="display:flex;flex-wrap:wrap;gap:8px"><span style="font-size:12px;color:#c7ced3;border:1px solid #2a3439;padding:5px 10px;border-radius:999px">Mesh</span><span style="font-size:12px;color:#c7ced3;border:1px solid #2a3439;padding:5px 10px;border-radius:999px">Orbital tracking</span><span style="font-size:12px;color:#c7ced3;border:1px solid #2a3439;padding:5px 10px;border-radius:999px">Low-cost nodes</span></div>
-<div style="margin-top:auto;padding-top:20px;border-top:1px solid #1c2328;display:flex;align-items:center;gap:10px;font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:0.12em;color:#d9a05a"><span style="width:8px;height:8px;border-radius:50%;border:1.5px solid #d9a05a;box-sizing:border-box"></span>CONCEPT / EARLY DESIGN</div>
-</div>
+<article style="flex:1 1 320px;min-width:0;background:#0a0b0d;padding:40px 32px;display:flex;flex-direction:column;gap:18px">
+<div style="display:flex;justify-content:space-between;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.2em;color:#8f9295"><span>TEGMARO · 02</span><span style="color:#d9a05a">○ CONCEPT</span></div>
+<h3 style="font-family:'Space Grotesk',sans-serif;font-size:28px;font-weight:500;line-height:1.08;letter-spacing:-0.03em;margin:12px 0 0">Distributed Space Sensing</h3>
+<p style="font-size:16px;line-height:1.6;color:#a9acb0;margin:0">Low-cost mesh sensing for orbital object tracking, engineered to replace exquisite single-point systems.</p>
+<div style="margin-top:auto;padding-top:20px;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.16em;color:#777775">MESH · ORBITAL TRACKING · LOW-COST NODES</div>
 </article>
-
-<article style="flex:1 1 320px;min-width:0;border:1px solid #1c2328;background:#0a0d10;display:flex;flex-direction:column">
-<div style="height:4px;background:#c98a3e"></div>
-<div style="padding:36px 32px;display:flex;flex-direction:column;gap:18px;flex:1">
-<div style="display:flex;align-items:center;justify-content:space-between"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:0.14em;color:#8f9aa1">TEGMARO · 03</span><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect x="4" y="4" width="8" height="8" fill="#3a4a52"></rect><rect x="18" y="4" width="8" height="8" fill="#3a4a52"></rect><rect x="4" y="18" width="8" height="8" fill="#3a4a52"></rect><rect x="18" y="18" width="8" height="8" fill="#5fd4c4"></rect></svg></div>
-<h3 style="font-family:'Space Grotesk',sans-serif;font-size:26px;font-weight:600;line-height:1.15;margin:0">Sovereign Edge Compute</h3>
-<p style="font-size:16px;line-height:1.6;color:#a9b2b8;margin:0">Federated inference on low-cost hardware substrates — no cloud dependency, no single point of failure.</p>
-<div style="display:flex;flex-wrap:wrap;gap:8px"><span style="font-size:12px;color:#c7ced3;border:1px solid #2a3439;padding:5px 10px;border-radius:999px">Federated</span><span style="font-size:12px;color:#c7ced3;border:1px solid #2a3439;padding:5px 10px;border-radius:999px">On-device</span><span style="font-size:12px;color:#c7ced3;border:1px solid #2a3439;padding:5px 10px;border-radius:999px">Sovereign</span></div>
-<div style="margin-top:auto;padding-top:20px;border-top:1px solid #1c2328;display:flex;align-items:center;gap:10px;font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:0.12em;color:#d9a05a"><span style="width:8px;height:8px;border-radius:50%;border:1.5px solid #d9a05a;box-sizing:border-box"></span>CONCEPT / EARLY DESIGN</div>
-</div>
+<article style="flex:1 1 320px;min-width:0;background:#0a0b0d;padding:40px 32px;display:flex;flex-direction:column;gap:18px">
+<div style="display:flex;justify-content:space-between;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.2em;color:#8f9295"><span>TEGMARO · 03</span><span style="color:#d9a05a">○ CONCEPT</span></div>
+<h3 style="font-family:'Space Grotesk',sans-serif;font-size:28px;font-weight:500;line-height:1.08;letter-spacing:-0.03em;margin:12px 0 0">Sovereign Edge Compute</h3>
+<p style="font-size:16px;line-height:1.6;color:#a9acb0;margin:0">Federated inference on low-cost hardware substrates — no cloud dependency, no single point of failure.</p>
+<div style="margin-top:auto;padding-top:20px;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.16em;color:#777775">FEDERATED · ON-DEVICE · SOVEREIGN</div>
 </article>
-
+</div>
+<div style="display:flex;flex-wrap:wrap;margin-top:56px;border-top:1px solid #1f2225">
+<div class="stat" style="flex:1 1 220px;padding:32px 24px 0 0"><div style="font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:48px;letter-spacing:-0.04em;line-height:1">3</div><div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.18em;color:#8f9295;margin-top:12px">ACTIVE PROGRAMS</div></div>
+<div class="stat" style="flex:1 1 220px;padding:32px 24px 0 0"><div style="font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:48px;letter-spacing:-0.04em;line-height:1">1</div><div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.18em;color:#8f9295;margin-top:12px">PROTOTYPE VALIDATED</div></div>
+<div class="stat" style="flex:1 1 220px;padding:32px 24px 0 0"><div style="font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:48px;letter-spacing:-0.04em;line-height:1">0</div><div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.18em;color:#8f9295;margin-top:12px">CLOUD DEPENDENCIES</div></div>
+<div class="stat" style="flex:1 1 220px;padding:32px 0 0 0"><div style="font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:48px;letter-spacing:-0.04em;line-height:1">Few</div><div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.18em;color:#8f9295;margin-top:12px">ENGAGEMENTS AT A TIME</div></div>
 </div>
 </div>
 </section>
 
-<!-- STATS -->
-<section style="border-bottom:1px solid #1c2328">
-<div class="wrap" style="max-width:1280px;margin:0 auto;padding:0 40px;box-sizing:border-box;display:flex;flex-wrap:wrap">
-<div class="stat" style="flex:1 1 240px;padding:48px 24px 48px 0;border-right:1px solid #1c2328"><div style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:56px;line-height:1;color:#5fd4c4">3</div><div style="font-size:15px;color:#a9b2b8;margin-top:12px">Active sensing programs</div></div>
-<div class="stat" style="flex:1 1 240px;padding:48px 24px;border-right:1px solid #1c2328"><div style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:56px;line-height:1;color:#5fd4c4">1</div><div style="font-size:15px;color:#a9b2b8;margin-top:12px">Working prototype validated</div></div>
-<div class="stat" style="flex:1 1 240px;padding:48px 24px;border-right:1px solid #1c2328"><div style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:56px;line-height:1;color:#5fd4c4">0</div><div style="font-size:15px;color:#a9b2b8;margin-top:12px">Cloud dependencies</div></div>
-<div class="stat" style="flex:1 1 240px;padding:48px 0 48px 24px"><div style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:56px;line-height:1;color:#5fd4c4">Few</div><div style="font-size:15px;color:#a9b2b8;margin-top:12px">Engagements at a time, by design</div></div>
+<!-- FAQ (light) -->
+<section id="faq" style="background:#f4f3ee;color:#0a0b0d">
+<div class="wrap v" style="max-width:1360px;margin:0 auto;padding:128px 48px;box-sizing:border-box">
+<div style="display:flex;justify-content:space-between;align-items:flex-end;gap:16px;margin-bottom:40px">
+<div><div style="font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;letter-spacing:0.24em;color:#5a5a58;margin-bottom:16px">FAQ</div><h2 style="font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:clamp(32px,3.8vw,52px);line-height:1;letter-spacing:-0.04em;margin:0">Questions we get asked.</h2></div>
 </div>
-</section>
-
-<!-- WHY -->
-<section id="why" style="border-bottom:1px solid #1c2328;position:relative">
-<div class="wrap v" style="max-width:1280px;margin:0 auto;padding:120px 40px;box-sizing:border-box;display:flex;flex-wrap:wrap;gap:64px">
-<div style="flex:1 1 280px">
-<div style="font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:0.18em;color:#5fd4c4;margin-bottom:18px">WHY WE EXIST</div>
-<h2 style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:clamp(30px,3.4vw,44px);line-height:1.1;letter-spacing:-0.02em;margin:0">Built for where it ends up, not where it was tested.</h2>
-</div>
-<div style="flex:2 1 520px;min-width:0">
-<p style="font-size:24px;line-height:1.55;color:#e8ebee;margin:0 0 24px">Most sensing hardware is built for the environment it was tested in — not the one it ends up in. When conditions get harder, it degrades, drifts, or simply fails.</p>
-<p style="font-size:20px;line-height:1.6;color:#a9b2b8;margin:0">Tegmaro takes on the sensing problems that call for a different approach: novel transduction, distributed architectures, and compute pushed to the edge. We work on a small number of hard problems at a time, and stay with them past the prototype.</p>
+<div style="border-top:1px solid #d9d8d1">
+<div style="display:flex;flex-wrap:wrap;gap:12px 48px;padding:32px 0;border-bottom:1px solid #d9d8d1"><h3 style="flex:1 1 320px;font-family:'Space Grotesk',sans-serif;font-size:24px;font-weight:500;letter-spacing:-0.03em;margin:0">What does Tegmaro do?</h3><p style="flex:1.4 1 420px;font-size:17px;line-height:1.6;color:#5a5a58;margin:0">Tegmaro designs and fields sensing hardware for environments where conventional systems fail — contested, remote, and resource-constrained conditions.</p></div>
+<div style="display:flex;flex-wrap:wrap;gap:12px 48px;padding:32px 0;border-bottom:1px solid #d9d8d1"><h3 style="flex:1 1 320px;font-family:'Space Grotesk',sans-serif;font-size:24px;font-weight:500;letter-spacing:-0.03em;margin:0">What programs is Tegmaro working on?</h3><p style="flex:1.4 1 420px;font-size:17px;line-height:1.6;color:#5a5a58;margin:0">Three: Chemical &amp; Olfactory Sensing (prototype validated), Distributed Space Sensing for orbital object tracking (concept / early design), and Sovereign Edge Compute (concept / early design).</p></div>
+<div style="display:flex;flex-wrap:wrap;gap:12px 48px;padding:32px 0;border-bottom:1px solid #d9d8d1"><h3 style="flex:1 1 320px;font-family:'Space Grotesk',sans-serif;font-size:24px;font-weight:500;letter-spacing:-0.03em;margin:0">Do Tegmaro systems depend on the cloud?</h3><p style="flex:1.4 1 420px;font-size:17px;line-height:1.6;color:#5a5a58;margin:0">No. Compute is pushed to the edge with federated inference on low-cost hardware, so there is no cloud dependency and no single point of failure.</p></div>
+<div style="display:flex;flex-wrap:wrap;gap:12px 48px;padding:32px 0;border-bottom:1px solid #d9d8d1"><h3 style="flex:1 1 320px;font-family:'Space Grotesk',sans-serif;font-size:24px;font-weight:500;letter-spacing:-0.03em;margin:0">How do I work with Tegmaro?</h3><p style="flex:1.4 1 420px;font-size:17px;line-height:1.6;color:#5a5a58;margin:0">Email <a href="mailto:hello@tegmaro.com" style="color:#0f8a7d">hello@tegmaro.com</a>. We take on a small number of engagements at a time and stay with each problem past the prototype.</p></div>
 </div>
 </div>
 </section>
 
-<!-- FAQ -->
-<section id="faq" style="border-bottom:1px solid #1c2328;background:#0c1013">
-<div class="wrap v" style="max-width:1280px;margin:0 auto;padding:112px 40px;box-sizing:border-box;display:flex;flex-wrap:wrap;gap:64px">
-<div style="flex:1 1 280px">
-<div style="font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:0.18em;color:#5fd4c4;margin-bottom:18px">FAQ</div>
-<h2 style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:clamp(30px,3.4vw,44px);line-height:1.1;letter-spacing:-0.02em;margin:0">Questions we get asked.</h2>
-</div>
-<div style="flex:2 1 520px;min-width:0;display:flex;flex-direction:column;border-top:1px solid #1c2328">
-<div style="padding:28px 0;border-bottom:1px solid #1c2328"><h3 style="font-family:'Space Grotesk',sans-serif;font-size:20px;font-weight:600;margin:0 0 10px">What does Tegmaro do?</h3><p style="font-size:16px;line-height:1.6;color:#a9b2b8;margin:0">Tegmaro designs and fields sensing hardware for environments where conventional systems fail — contested, remote, and resource-constrained conditions.</p></div>
-<div style="padding:28px 0;border-bottom:1px solid #1c2328"><h3 style="font-family:'Space Grotesk',sans-serif;font-size:20px;font-weight:600;margin:0 0 10px">What programs is Tegmaro working on?</h3><p style="font-size:16px;line-height:1.6;color:#a9b2b8;margin:0">Three: Chemical &amp; Olfactory Sensing (prototype validated), Distributed Space Sensing for orbital object tracking (concept / early design), and Sovereign Edge Compute (concept / early design).</p></div>
-<div style="padding:28px 0;border-bottom:1px solid #1c2328"><h3 style="font-family:'Space Grotesk',sans-serif;font-size:20px;font-weight:600;margin:0 0 10px">Do Tegmaro systems depend on the cloud?</h3><p style="font-size:16px;line-height:1.6;color:#a9b2b8;margin:0">No. Compute is pushed to the edge with federated inference on low-cost hardware, so there is no cloud dependency and no single point of failure.</p></div>
-<div style="padding:28px 0;border-bottom:1px solid #1c2328"><h3 style="font-family:'Space Grotesk',sans-serif;font-size:20px;font-weight:600;margin:0 0 10px">How do I work with Tegmaro?</h3><p style="font-size:16px;line-height:1.6;color:#a9b2b8;margin:0">Email <a href="mailto:hello@tegmaro.com" style="color:#5fd4c4">hello@tegmaro.com</a>. We take on a small number of engagements at a time and stay with each problem past the prototype.</p></div>
-</div>
-</div>
-</section>
-
-<!-- CONTACT -->
-<section id="contact" style="position:relative;border-bottom:1px solid #1c2328;background-image:radial-gradient(circle,rgba(95,212,196,0.08) 1px,transparent 1.6px);background-size:28px 28px">
-<div class="wrap v" style="max-width:1280px;margin:0 auto;padding:120px 40px;box-sizing:border-box;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:40px">
-<div style="max-width:680px">
-<div style="font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:0.18em;color:#5fd4c4;margin-bottom:18px">WORK WITH US</div>
-<h2 style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:clamp(34px,4.4vw,60px);line-height:1.04;letter-spacing:-0.02em;margin:0 0 20px">Working on a hard sensing problem?</h2>
-<p style="font-size:18px;color:#a9b2b8;margin:0">We take on a small number of engagements at a time.</p>
-</div>
-<div style="display:flex;flex-direction:column;gap:14px">
-<a href="mailto:hello@tegmaro.com" style="display:inline-flex;align-items:center;justify-content:center;gap:10px;background:#5fd4c4;color:#0a0d10;text-decoration:none;font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:17px;padding:18px 32px;border-radius:2px">Request a briefing <span aria-hidden="true">→</span></a>
-<a href="mailto:hello@tegmaro.com" style="text-align:center;color:#5fd4c4;text-decoration:none;font-family:'IBM Plex Mono',monospace;font-size:14px;padding:12px">hello@tegmaro.com</a>
+<!-- CONTACT (grained stone) -->
+<section id="contact" style="position:relative;background:radial-gradient(ellipse 80% 120% at 80% 100%,#5d5f5c 0%,#3a3c3b 45%,#1a1b1c 100%);overflow:hidden">
+<svg aria-hidden="true" style="position:absolute;inset:0;width:100%;height:100%;opacity:0.32;mix-blend-mode:overlay;pointer-events:none"><filter id="grain2"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" stitchTiles="stitch"></feTurbulence></filter><rect width="100%" height="100%" filter="url(#grain2)"></rect></svg>
+<div class="wrap v" style="position:relative;max-width:1360px;margin:0 auto;padding:140px 48px;box-sizing:border-box;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:40px">
+<div style="max-width:760px"><div style="font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;letter-spacing:0.24em;color:#ffffff;opacity:0.8;margin-bottom:20px">WORK WITH US</div><h2 style="font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:clamp(36px,5vw,72px);line-height:0.98;letter-spacing:-0.04em;margin:0 0 20px">Working on a hard sensing problem?</h2><p style="font-size:18px;color:rgba(255,255,255,0.82);margin:0">We take on a small number of engagements at a time.</p></div>
+<div style="display:flex;flex-direction:column;gap:12px">
+<a href="mailto:hello@tegmaro.com" style="text-decoration:none;background:#ffffff;color:#0a0b0d;font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;letter-spacing:0.2em;padding:18px 24px;text-align:center">REQUEST A BRIEFING →</a>
+<a href="mailto:hello@tegmaro.com" style="text-decoration:none;color:#ffffff;font-family:'JetBrains Mono',monospace;font-size:13px;letter-spacing:0.08em;padding:12px;text-align:center">hello@tegmaro.com</a>
 </div>
 </div>
 </section>
 
 </main>
 <!-- FOOTER -->
-<footer>
-<div class="wrap" style="max-width:1280px;margin:0 auto;padding:56px 40px 36px;box-sizing:border-box">
-<div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:40px;margin-bottom:48px">
-<div style="max-width:340px">
-<div style="display:flex;align-items:center;gap:10px;margin-bottom:14px"><svg width="22" height="22" viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="6.5" fill="none" stroke="#5fd4c4" stroke-width="1.6"></circle><circle cx="15" cy="15" r="2.6" fill="#5fd4c4"></circle></svg><span style="font-family:'Space Grotesk',sans-serif;font-weight:600;letter-spacing:0.08em">TEGMARO</span></div>
-<p style="font-size:14px;line-height:1.6;color:#8f9aa1;margin:0">Advanced sensor systems for difficult environments.</p>
-</div>
+<footer style="background:#0a0b0d">
+<div class="wrap" style="max-width:1360px;margin:0 auto;padding:64px 48px 32px;box-sizing:border-box">
+<div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:40px;margin-bottom:56px">
+<div style="font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:clamp(40px,7vw,104px);letter-spacing:-0.05em;line-height:0.9;color:#ffffff">TEGMARO</div>
 <div style="display:flex;flex-wrap:wrap;gap:64px">
-<div style="display:flex;flex-direction:column;gap:10px"><div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.16em;color:#8f9aa1;margin-bottom:4px">PROGRAMS</div><a href="#programs" style="color:#c7ced3;text-decoration:none;font-size:14px">Chemical &amp; Olfactory</a><a href="#programs" style="color:#c7ced3;text-decoration:none;font-size:14px">Distributed Space</a><a href="#programs" style="color:#c7ced3;text-decoration:none;font-size:14px">Sovereign Edge Compute</a></div>
-<div style="display:flex;flex-direction:column;gap:10px"><div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.16em;color:#8f9aa1;margin-bottom:4px">COMPANY</div><a href="#approach" style="color:#c7ced3;text-decoration:none;font-size:14px">Approach</a><a href="#why" style="color:#c7ced3;text-decoration:none;font-size:14px">Why we exist</a><a href="#faq" style="color:#c7ced3;text-decoration:none;font-size:14px">FAQ</a><a href="#contact" style="color:#c7ced3;text-decoration:none;font-size:14px">Contact</a></div>
+<div style="display:flex;flex-direction:column;gap:12px"><div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.2em;color:#8f9295;margin-bottom:4px">PROGRAMS</div><a href="#programs" style="text-decoration:none;font-size:15px;color:#d6d8da">Chemical &amp; Olfactory</a><a href="#programs" style="text-decoration:none;font-size:15px;color:#d6d8da">Distributed Space</a><a href="#programs" style="text-decoration:none;font-size:15px;color:#d6d8da">Sovereign Edge Compute</a></div>
+<div style="display:flex;flex-direction:column;gap:12px"><div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.2em;color:#8f9295;margin-bottom:4px">COMPANY</div><a href="#approach" style="text-decoration:none;font-size:15px;color:#d6d8da">Approach</a><a href="#why" style="text-decoration:none;font-size:15px;color:#d6d8da">Why we exist</a><a href="#faq" style="text-decoration:none;font-size:15px;color:#d6d8da">FAQ</a><a href="#contact" style="text-decoration:none;font-size:15px;color:#d6d8da">Contact</a></div>
 </div>
 </div>
-<div style="border-top:1px solid #1c2328;padding-top:24px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;color:#8f9aa1;font-size:13px"><span>© 2026 Tegmaro Systems</span><span>tegmaro.com</span></div>
+<div style="border-top:1px solid #1f2225;padding-top:24px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.16em;color:#8f9295"><span>© 2026 TEGMARO SYSTEMS</span><span>ADVANCED SENSOR SYSTEMS FOR DIFFICULT ENVIRONMENTS</span><a href="#top" style="text-decoration:none;color:#8f9295">BACK TO TOP ↑</a></div>
 </div>
 </footer>
 
