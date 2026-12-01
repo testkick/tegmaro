@@ -1,6 +1,6 @@
 # Tegmaro
 
-> Tegmaro (Tegmaro Systems) designs and fields sensing hardware for environments where conventional systems fail — contested, remote, and resource-constrained conditions. Website: https://tegmaro.com. Contact: hello@tegmaro.com.
+> Tegmaro (Tegmaro Systems) designs and fields sensing hardware for environments where conventional systems fail — contested, remote, and resource-constrained conditions. Website: https://tegmaro.com. Contact: glen@tegmaro.com.
 
 ## Why Tegmaro exists
 
@@ -14,7 +14,7 @@ Most sensing hardware is built for the environment it was tested in, not the one
 
 ## Working with Tegmaro
 
-Tegmaro takes on a small number of engagements at a time. Email hello@tegmaro.com to request a briefing.
+Tegmaro takes on a small number of engagements at a time. Email glen@tegmaro.com to request a briefing.
 
 ## Pages
 
